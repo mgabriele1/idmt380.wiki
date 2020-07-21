@@ -1,6 +1,6 @@
 # **Status Report for W02**
 **Reporting Period:**
-06/30/2020 - 06/06/2020
+06/30/2020 - 07/06/2020
 
 
 ***
