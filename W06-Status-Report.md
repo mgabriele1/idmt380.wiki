@@ -22,12 +22,10 @@ Ahmed Nassar, Melissa Gabriele, Victoria Stauffer
 
 **Completed during this period**
 
-* Refined UI/CSS
-** Trouble came when merging, the source for the CSS updates were out of date causing conflicts
+* Refined UI/CSS, Trouble came when merging, the source for the CSS updates were out of date causing conflicts
 * Included SVG download tool
 * Began work on undo tool
-* Fixed 2 pieces of artwork for fill tool
-** Set Img Trace Threshold to 200+, Paths to 100%, Noise to 1px
+* Fixed 2 pieces of artwork for fill tool, Set IMG Trace Threshold to 200+, Paths to 100%, Noise to 1px
 * Added Gulp for CSS optimization
 
 **Planned for next reporting period**
