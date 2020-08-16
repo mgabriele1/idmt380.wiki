@@ -36,7 +36,7 @@ Ahmed Nassar, Melissa Gabriele, Victoria Stauffer
 | UI updates from Critique        | 2 column index, different undo btn, index img wrap issues |
 | Finish undo btn                 | Assigned to: Hunter                                       |
 | Fix rest of artwork for fill    | Threshold to 200+, Paths to 100%, Noise to 1px            |
-| Implement search                | Assigned to: Hunter                                       |
+| Implement search                | Assigned to: Mel                                       |
 
 ***
 
