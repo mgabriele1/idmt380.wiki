@@ -30,9 +30,9 @@ Ahmed Nassar, Melissa Gabriele, Victoria Stauffer
 
 | Task                            | Details                                                   |
 |---------------------------------|-----------------------------------------------------------|
-| UI updates from Critique        | Index img wrap issues, back to top style.                 |
-| Implement search                | Assigned to: Mel                                          |
-| R&D optimizations for HTML/PHP  | Assigned to: Hunter                                       |
+| Pretty up back to top button    | Assigned to: Victoria                                     |
+| Finish search                   | Assigned to: Ahmed                                        |
+| Continued optimizations for app | Assigned to: Hunter                                       |
 
 ***
 
