@@ -24,6 +24,7 @@ Ahmed Nassar, Melissa Gabriele, Victoria Stauffer
 
 * Improved back to top button visually
 * Optimized file structure, Repo, and instructions for READEME.md
+* Fixed many CSS issues, optimized all around
 * User created artwork implemented
 
 **Planned for next reporting period**
