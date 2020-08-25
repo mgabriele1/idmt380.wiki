@@ -33,6 +33,7 @@ Ahmed Nassar, Melissa Gabriele, Victoria Stauffer
 | Pretty up back to top button    | Assigned to: Victoria                                     |
 | Finish search                   | Assigned to: Ahmed                                        |
 | Continued optimizations for app | Assigned to: Hunter                                       |
+| Implement user-created section  | Assigned to: Hunter                                       |
 
 ***
 
