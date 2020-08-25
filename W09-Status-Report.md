@@ -24,13 +24,15 @@ Ahmed Nassar, Melissa Gabriele, Victoria Stauffer
 
 * Improved back to top button visually
 * Optimized file structure, Repo, and instructions for READEME.md
-* Search by tags complete
+* User created artwork implemented
 
 **Planned for next reporting period**
 
 | Task                            | Details                                                   |
 |---------------------------------|-----------------------------------------------------------|
-| Babel for IE JS support         | Assigned to: Hunter                                       |
+| Babel for IE JS support         |                                                           |
+| Fix undo function bugs          | 2nd cycle of undo doesn't work                            |
+| Optimize user created           | Currently, artwork is stored as text in db, loads slow    |
 
 
 ***
